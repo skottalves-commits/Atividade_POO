@@ -50,7 +50,6 @@ public class Tamagoshi {
 
   // d. Métodos de impressão
   public void imprimir() {
-    System.out.println("=======Tamagoshi=======");
     System.out.println("Nome: " + this.name);
     System.out.println("Fome: " + this.fome);
     System.out.println("Idade: " + this.idade);
@@ -60,21 +59,30 @@ public class Tamagoshi {
 
   // e. Método para testar dois Tamagoshi
   public static void main(String[] args) {
+
+    // Estado incial do Tamagoshi
+      Tamagoshi t0 = new Tamagoshi("Kit", 5, 5, 25);
+    
     // Instanciando dois Tamagoshi
       Tamagoshi t1 = new Tamagoshi("Kit", 5, 5, 25);
-      Tamagoshi t2 = new Tamagoshi("Kat", 10, 6, 20);
+      Tamagoshi t2 = new Tamagoshi("Kit", 5, 5, 25);
       
       // alterando atributos
       t1.alterarFome(10);
       t1.alterarSaude(15);
       
-      t2.alteraName("GATÃO");
+      t2.alteraName("GATAUM");
       t2.alterarFome(5);
 
       // Resultados
+      System.out.println("Tamagoshi Inicial");
+      t0.imprimir();
+
+      System.out.println("Tamagoshi 1");
       t1.imprimir();
+
+      System.out.println("Tamagoshi 2");
       t2.imprimir();
   }
 }
-
 
